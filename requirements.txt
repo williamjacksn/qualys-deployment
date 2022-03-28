@@ -23,7 +23,7 @@ cffi==1.14.5
     #   pynacl
 cryptography==3.4.7
     # via paramiko
-fabric==2.6.0
+fabric==2.7.0
     # via -r requirements.in
 invoke==1.5.0
     # via fabric
